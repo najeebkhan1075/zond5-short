@@ -1,0 +1,61 @@
+{
+ "duration_s": 64.283,
+ "flash": [
+  168,
+  172
+ ],
+ "fps": 30,
+ "note": "1 hook capsule+tortoises+Moon golden, 2 setting scientists pack capsule, 3 perfect passengers no lunch, 4 Proton launch Baikonur, 5 loop far side Moon, 6 luckily/unluckily guidance, 7 bowl analogy golden, 8 splash Indian Ocean, 9 recovered hungry lettuce, 10 Apollo callback golden tortoises",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 168
+  },
+  {
+   "id": 2,
+   "a": 168,
+   "b": 466
+  },
+  {
+   "id": 3,
+   "a": 466,
+   "b": 750
+  },
+  {
+   "id": 4,
+   "a": 750,
+   "b": 875
+  },
+  {
+   "id": 5,
+   "a": 875,
+   "b": 1028
+  },
+  {
+   "id": 6,
+   "a": 1028,
+   "b": 1204
+  },
+  {
+   "id": 7,
+   "a": 1204,
+   "b": 1381
+  },
+  {
+   "id": 8,
+   "a": 1381,
+   "b": 1520
+  },
+  {
+   "id": 9,
+   "a": 1520,
+   "b": 1739
+  },
+  {
+   "id": 10,
+   "a": 1739,
+   "b": 1929
+  }
+ ]
+}

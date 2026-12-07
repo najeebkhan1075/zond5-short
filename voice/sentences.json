@@ -1,0 +1,133 @@
+{
+ "full_duration": 64.283458,
+ "sentence_sum_raw": 67.235542,
+ "scale": 0.9560934007195183,
+ "sentences": [
+  {
+   "sentence": "The first travellers to circle the Moon were not astronauts.",
+   "start": 0.0,
+   "end": 3.104,
+   "duration": 3.104,
+   "words": 10
+  },
+  {
+   "sentence": "They were two tortoises, and they came home alive.",
+   "start": 3.104,
+   "end": 5.613,
+   "duration": 2.509,
+   "words": 9
+  },
+  {
+   "sentence": "In September nineteen sixty-eight, the Soviet Union wanted to test a capsule built for cosmonauts.",
+   "start": 5.613,
+   "end": 10.615,
+   "duration": 5.002,
+   "words": 15
+  },
+  {
+   "sentence": "Instead of people, they packed two Russian tortoises, plus flies, worms, seeds and plants.",
+   "start": 10.615,
+   "end": 15.532,
+   "duration": 4.917,
+   "words": 14
+  },
+  {
+   "sentence": "The tortoises were perfect passengers.",
+   "start": 15.532,
+   "end": 17.701,
+   "duration": 2.169,
+   "words": 5
+  },
+  {
+   "sentence": "They needed no seat, no controls, and could go a long time without food.",
+   "start": 17.701,
+   "end": 21.456,
+   "duration": 3.755,
+   "words": 14
+  },
+  {
+   "sentence": "Which was lucky, because lunch had already been cancelled for twelve days.",
+   "start": 21.456,
+   "end": 25.013,
+   "duration": 3.557,
+   "words": 12
+  },
+  {
+   "sentence": "A Proton rocket blasted them from Baikonur, and Zond Five sped away from Earth.",
+   "start": 25.013,
+   "end": 29.165,
+   "duration": 4.152,
+   "words": 14
+  },
+  {
+   "sentence": "Three days later, it looped around the far side of the Moon, passing one thousand nine hundred and fifty kilometres above it.",
+   "start": 29.165,
+   "end": 34.281,
+   "duration": 5.115,
+   "words": 22
+  },
+  {
+   "sentence": "Luckily, the Moon's gravity bent their path back toward home.",
+   "start": 34.281,
+   "end": 37.299,
+   "duration": 3.019,
+   "words": 10
+  },
+  {
+   "sentence": "Unluckily, a guidance failure ruined the landing plan.",
+   "start": 37.299,
+   "end": 40.12,
+   "duration": 2.821,
+   "words": 8
+  },
+  {
+   "sentence": "It is like rolling a ball around the rim of a bowl.",
+   "start": 40.12,
+   "end": 42.912,
+   "duration": 2.792,
+   "words": 12
+  },
+  {
+   "sentence": "The curve keeps turning it, until it rolls back the way it came.",
+   "start": 42.912,
+   "end": 46.045,
+   "duration": 3.132,
+   "words": 13
+  },
+  {
+   "sentence": "On September twenty-first, the capsule splashed into the Indian Ocean instead of Kazakhstan.",
+   "start": 46.045,
+   "end": 50.678,
+   "duration": 4.634,
+   "words": 13
+  },
+  {
+   "sentence": "Soviet ships fished it out, opened the hatch, and found both tortoises alive, active, and very hungry.",
+   "start": 50.678,
+   "end": 55.567,
+   "duration": 4.889,
+   "words": 17
+  },
+  {
+   "sentence": "They had lost about ten percent of their body weight.",
+   "start": 55.567,
+   "end": 57.962,
+   "duration": 2.396,
+   "words": 10
+  },
+  {
+   "sentence": "Three months later, Apollo Eight carried the first humans around the Moon.",
+   "start": 57.962,
+   "end": 61.208,
+   "duration": 3.246,
+   "words": 12
+  },
+  {
+   "sentence": "But the slowest racers in history had already won.",
+   "start": 61.208,
+   "end": 64.283,
+   "duration": 3.076,
+   "words": 9
+  }
+ ]
+}
